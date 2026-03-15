@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Software Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Paleta de colores Dark Theme + Neón */
+        :root {
+            --bg-color: #0a192f;
+            --bg-card: #112240;
+            --text-main: #ccd6f6;
+            --text-secondary: #8892b0;
+            --accent: #64ffda; /* Verde cian tipo hacker/tech */
+            --font-main: 'Inter', sans-serif;
+            --font-mono: 'Fira Code', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-main);
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 80px 0;
+        }
+
+        /* Tipografía general */
+        h1, h2, h3 {
+            font-weight: 800;
+            color: var(--text-main);
+        }
+
+        p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: var(--accent);
+            font-family: var(--font-mono);
+            font-size: 0.9rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 8vw, 80px);
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            font-size: clamp(30px, 6vw, 60px);
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 600px;
+        }
+
+        /* Secciones */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .section-title::before {
+            content: "/> ";
+            color: var(--accent);
+            font-family: var(--font-mono);
+            font-size: 24px;
+            margin-right: 10px;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            height: 1px;
+            width: 300px;
+            background-color: #233554;
+            margin-left: 20px;
+        }
+
+        /* Grid de Proyectos */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            padding: 30px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .card .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        /* Certificaciones y Logros */
+        .list-items {
+            list-style: none;
+        }
+
+        .list-items li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 15px;
+            color: var(--text-secondary);
+        }
+
+        .list-items li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-size: 20px;
+            line-height: 24px;
+        }
+
+        .list-items strong {
+            color: var(--text-main);
+        }
+
+        /* Botón de Contacto */
+        .btn {
+            display: inline-block;
+            color: var(--accent);
+            background-color: transparent;
+            border: 1px solid var(--accent);
+            border-radius: 4px;
+            padding: 15px 30px;
+            font-family: var(--font-mono);
+            text-decoration: none;
+            margin-top: 30px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: rgba(100, 255, 218, 0.1);
+        }
+
+        /* Footer / Contacto */
+        .contact {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact .section-title {
+            justify-content: center;
+        }
+        
+        .contact .section-title::after {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <section class="hero">
+            <span class="highlight">Hola, mi nombre es</span>
+            <h1>[Tu Nombre].</h1>
+            <h2>Software Engineer | Backend, AI & Cyber Defense.</h2>
+            <p>Construyendo arquitecturas escalables, seguras y potenciadas por datos. Más de 1.5 años transformando lógica compleja en soluciones reales.</p>
+            <a href="#contacto" class="btn">Contáctame</a>
+        </section>
+
+        <section id="sobre-mi">
+            <h2 class="section-title">Sobre Mí</h2>
+            <p>Soy un Desarrollador de Software con perfil Junior Avanzado, especializado en ecosistemas Backend, Ciberseguridad e Inteligencia Artificial. Mi enfoque es simple: escribir código limpio que sea rápido, seguro y escalable.</p>
+            <p>Mi inmersión en la tecnología empezó fuerte en 2019, conectando con el ecosistema tech a través de universidades y empresas líderes en Chile, Argentina y Perú. He forjado mi experiencia iterando entre el rigor académico de la investigación (semilleros en la UTP y proyectos conjuntos con la Universidad Javeriana) y la presión de resolver problemas reales en hackathons de alto rendimiento en Medellín y Cali.</p>
+            <p>Me apasiona integrar modelos de IA en plataformas empresariales y asegurar que cada endpoint esté blindado. Si hay un problema complejo de datos o seguridad, ahí es donde me gusta estar.</p>
+        </section>
+
+        <section id="proyectos">
+            <h2 class="section-title">Proyectos Destacados</h2>
+            <div class="projects-grid">
+                
+                <div class="card">
+                    <span class="highlight">Fintech / Cyber & IA</span>
+                    <h3>SecureCore Analytics</h3>
+                    <p>Plataforma de análisis de datos transaccionales para detectar anomalías y fraudes en tiempo real. Todo el flujo fue diseñado bajo el principio de Security by Design.</p>
+                    <div class="tech-stack">
+                        <span>F#</span>
+                        <span>SQL</span>
+                        <span>Python</span>
+                        <span>AWS SageMaker</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="highlight">Full-Stack / EdTech</span>
+                    <h3>UniConnect Portal</h3>
+                    <p>Sistema de gestión académica y vinculación interuniversitaria. Incluye un módulo de autenticación robusto (OAuth2) y sistema de control de accesos RBAC.</p>
+                    <div class="tech-stack">
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                        <span>OWASP Security</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <span class="highlight">Mobile & Backend</span>
+                    <h3>HackTrack Mobile</h3>
+                    <p>Aplicación móvil nativa para la gestión táctica de equipos y recursos en tiempo real durante competencias tecnológicas, conectada a una API de alta concurrencia.</p>
+                    <div class="tech-stack">
+                        <span>C#</span>
+                        <span>Android</span>
+                        <span>REST API</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="logros">
+            <h2 class="section-title">Certificaciones y Logros</h2>
+            <ul class="list-items">
+                <li><strong>Cybersecurity Analyst (CSA)</strong> – Certificado por Sentinel Vanguard Technologies.</li>
+                <li><strong>1er Puesto: Mejor Arquitectura Backend Segura</strong> – Hackathon Tech-Cali 2023.</li>
+                <li><strong>Participante Destacado en Semilleros de Innovación</strong> – Universidad Tecnológica de Pereira (UTP).</li>
+                <li><strong>Inmersión Tecnológica Internacional (2019)</strong> – Networking y análisis de ecosistemas de software en Chile, Argentina y Perú.</li>
+            </ul>
+        </section>
+
+        <section id="contacto" class="contact">
+            <h2 class="section-title">¿Qué Sigue?</h2>
+            <p>Actualmente estoy abierto a nuevas oportunidades donde pueda aportar valor en arquitecturas backend, ciberseguridad o integración de IA. Si tienes un proyecto en mente o simplemente quieres saludar, ¡mi bandeja de entrada está abierta!</p>
+            <a href="mailto:hola@tudominio-dev.com" class="btn">Envíame un correo</a>
+            
+            <div style="margin-top: 50px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-secondary);">
+                <p><a href="https://linkedin.com/in/tu-perfil-tech" style="color: var(--accent); text-decoration: none;">LinkedIn</a> | <a href="https://github.com/rallador-dev-core" style="color: var(--accent); text-decoration: none;">GitHub</a></p>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
